@@ -3,8 +3,6 @@
 
 **Estudante de Ciência da Computação | Desenvolvedor em formação**
 
-## Tecnologias que uso no meu dia
-
 ## Sobre mim
 
 Tenho 20 anos, moro em Brasília – DF e sou estudante de Ciência da Computação no CEUB. Tenho grande interesse pela área de desenvolvimento de software, especialmente nas linguagens Java, Python, C++ e JavaScript.
