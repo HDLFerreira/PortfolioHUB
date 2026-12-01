@@ -3,6 +3,25 @@
 
 **Estudante de Ciência da Computação | Desenvolvedor em formação**
 
+## Tecnologias que uso no meu dia
+
+<div style="display: inline_block"><br/>
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
+  <img width="12" />
+  
+
+</div>
+
+
 ## Sobre mim
 
 Tenho 20 anos, moro em Brasília – DF e sou estudante de Ciência da Computação no CEUB. Tenho grande interesse pela área de desenvolvimento de software, especialmente nas linguagens Java, Python, C++ e JavaScript.
